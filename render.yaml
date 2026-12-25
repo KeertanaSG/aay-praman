@@ -1,0 +1,15 @@
+# One-click deploy on Render (render.com → New → Blueprint → this repo).
+# Free tier disk is ephemeral: the demo data reseeds itself on every restart.
+services:
+  - type: web
+    name: aay-praman
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: DB_PATH
+        value: /tmp/app.db
