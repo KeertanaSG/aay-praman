@@ -2,7 +2,7 @@
 
 A Hindi-first, mobile-first tool for the revenue officers who process **income certificate (आय प्रमाण पत्र)** applications in Uttar Pradesh: the **Lekhpal** (village accountant), the **Revenue Inspector** (राजस्व निरीक्षक / Kanungo) and the **Tehsildar**. AI helps at each step. Every decision stays with the officer.
 
-- **Live app:** _add link after deploying_
+- **Live app:** https://aay-praman.onrender.com (free hosting: the first visit after a quiet spell can take about a minute to wake up)
 - **Logins** (password for all three: `demo@123`). The login screen also has one-tap demo buttons.
 
   | Username | Role | What they do |
