@@ -1,0 +1,7 @@
+# GitGuardian / ggshield config.
+# server/src/seed.ts holds the public demo login (demo@123) for the fictional seed accounts.
+# It is intentionally published so reviewers can log in; it is not a real credential.
+version: 2
+secret:
+  ignored_paths:
+    - server/src/seed.ts
